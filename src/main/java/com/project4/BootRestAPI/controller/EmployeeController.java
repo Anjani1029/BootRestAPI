@@ -62,6 +62,10 @@ public class EmployeeController {
 	public String greetHello() {
 		return "Hello World";
 	}
+	public String greetHello1() {
+		return "Hello World";
+	
+}
 }
 
 
